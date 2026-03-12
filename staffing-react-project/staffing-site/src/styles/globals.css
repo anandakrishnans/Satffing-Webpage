@@ -1,0 +1,79 @@
+/* ═══════════════════════════════════════════
+   TALENTBRIDGE — Global Styles
+   ═══════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Core Palette */
+  --white:        #ffffff;
+  --pearl:        #faf9f7;
+  --ivory:        #f4f2ee;
+  --stone:        #e8e5de;
+  --warm-gray:    #c8c4bb;
+  --mid-gray:     #8a857c;
+  --text:         #18170f;
+  --text-muted:   #5a5650;
+
+  /* Brand */
+  --forest:       #1d3a2f;
+  --forest-mid:   #2a5240;
+  --forest-light: #3d7558;
+  --forest-pale:  #e4ede8;
+  --gold:         #c4933f;
+  --gold-light:   #e8c07a;
+  --gold-pale:    #fdf6ea;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Outfit', system-ui, sans-serif;
+
+  /* Spacing */
+  --section-pad:  clamp(80px, 10vw, 140px);
+  --page-margin:  clamp(24px, 7vw, 120px);
+
+  /* Motion */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.45, 0, 0.55, 1);
+
+  /* Radius */
+  --radius-sm:    4px;
+  --radius-md:    8px;
+  --radius-lg:    16px;
+  --radius-xl:    28px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* Scroll-reveal utility */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
